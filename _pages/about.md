@@ -77,6 +77,10 @@ You can download my **CV** <a href="CV/LeiWang_CV.pdf"> here.
    *IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP), 2024* (**Oral Presentation**)
 
 ### Journal Papers
+
+- `IEEE TMC` [FedEL++: Efficient Federated Learning for Heterogeneous Clients](https://lei-wang-link.github.io/)  
+  Letian Zhang, Jieming Bian, **Lei Wang**, Jie Xu  
+  *IEEE Transactions on Mobile Computing, 2027*
   
 - `IEEE TON` [Quantum Entanglement Path Selection and Qubit Allocation via Adversarial Group Neural Bandits](https://ieeexplore.ieee.org/document/10811938)  
   Yin Huang\*, **Lei Wang**\*, Jie Xu  
