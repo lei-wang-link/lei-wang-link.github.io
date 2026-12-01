@@ -78,7 +78,7 @@ You can download my **CV** <a href="CV/LeiWang_CV.pdf"> here.
 
 ### Journal Papers
 
-- `IEEE TMC` [FedEL++: Efficient Federated Learning for Heterogeneous Clients](https://lei-wang-link.github.io/)  
+- `IEEE TMC` [FedEL++: Efficient Federated Learning for Heterogeneous Clients](https://ieeexplore.ieee.org/abstract/document/11793264)  
   Letian Zhang, Jieming Bian, **Lei Wang**, Jie Xu  
   *IEEE Transactions on Mobile Computing, 2027*
   
