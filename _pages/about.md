@@ -36,7 +36,7 @@ You can download my **CV** <a href="CV/LeiWang_CV.pdf"> here.
 </div>
 
 ### Conference Papers
-- `EMNLP 2026` [Breaking the Structural Identity: Personalized Federated LoRA Fine-tuning under Rank Heterogeneity](https://arxiv.org/abs/2609.00632)  
+- `EMNLP Findings 2026` [Breaking the Structural Identity: Personalized Federated LoRA Fine-tuning under Rank Heterogeneity](https://arxiv.org/abs/2609.00632)  
   **Lei Wang**\*, Jieming Bian\*, Letian Zhang, Jie Xu  
   *Conference on Empirical Methods in Natural Language Processing (EMNLP), 2026*
   
